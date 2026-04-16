@@ -1,0 +1,16 @@
+Row,N200,N500,N1000,N5000
+aleatoria.tif,2834,6852,12840,44109
+intermedia_M0001.tif,241,343,871,1745
+intermedia_M0005.tif,517,705,1170,3163
+intermedia_M0010.tif,744,1156,1422,3905
+intermedia_M0020.tif,1173,1449,2068,5073
+intermedia_M0050.tif,1474,2831,3332,7014
+intermedia_M0100.tif,2839,4241,5313,10808
+intermedia_M0200.tif,NaN,5214,7977,12488
+intermedia_M0200_MigualN.tif,2845,NaN,NaN,NaN
+intermedia_M0500.tif,NaN,NaN,11778,22568
+intermedia_M0500_MigualN.tif,NaN,6877,NaN,NaN
+intermedia_M1000.tif,NaN,NaN,NaN,31793
+intermedia_M1000_MigualN.tif,NaN,NaN,12768,NaN
+intermedia_M5000_MigualN.tif,NaN,NaN,NaN,43874
+red.tif,527,874,992,2019
