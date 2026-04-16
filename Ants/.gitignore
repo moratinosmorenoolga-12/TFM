@@ -1,0 +1,66 @@
+## =========================
+## MATLAB
+## =========================
+
+# Archivos temporales
+*.asv
+*.m~ 
+*.autosave
+
+# Archivos de sesión
+*.matlab
+*.prj
+*.mlproj
+*.mlx.autosave
+
+# Archivos de datos (cuidado: ignóralos solo si no son esenciales)
+*.mat
+*.fig
+
+# Archivos compilados
+*.mex*
+*.p
+*.slxc
+*.slxp
+
+# Simulink
+*.slxc
+*.slx.r*
+*.mdl.r*
+
+# Código generado
+codegen/
+slprj/
+
+# Archivos de caché
+*.cache
+*.log
+*.tmp
+
+# Carpeta de preferencias MATLAB (a veces aparece)
+prefdir/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+## =========================
+## Editor / IDE
+## =========================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Archivos de backup
+*~
+
+## =========================
+## OneDrive (importante en tu caso)
+## =========================
+
+# Archivos temporales de OneDrive
+*.tmp
+*.lnk
